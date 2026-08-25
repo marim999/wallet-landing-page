@@ -1,0 +1,24 @@
+body{
+     font-family: "Oswald", sans-serif;
+}
+.btnbackground{
+    background-color: #50B66C !important;
+}
+.text-light-success{
+    color: #50B66C !important;
+}
+.custom-top-spacing {
+    margin-top: 20px; 
+}
+@media (min-width: 992px) {
+    .custom-top-spacing {
+        margin-top: 250px; 
+    }
+}
+.hero h1{
+    font-size: 3rem !important;
+}
+.light-purpel{
+    background-color: #E8E5FA;
+    color: #927AF1;
+}
